@@ -1,0 +1,77 @@
+{
+  "corridor_id": "6fd0231e-e30a-4161-87d7-95aff24cbdb2",
+  "name": "DEMO FIXTURE \u2014 Synthetic import rehearsal",
+  "road_side": "East",
+  "geometry_coordinates": [
+    [
+      80.346,
+      26.451
+    ],
+    [
+      80.3469,
+      26.451
+    ]
+  ],
+  "points": [
+    {
+      "point_code": "P01",
+      "latitude": 26.451,
+      "longitude": 80.346,
+      "landmark": "Synthetic landmark 01"
+    },
+    {
+      "point_code": "P02",
+      "latitude": 26.451,
+      "longitude": 80.3461,
+      "landmark": "Synthetic landmark 02"
+    },
+    {
+      "point_code": "P03",
+      "latitude": 26.451,
+      "longitude": 80.3462,
+      "landmark": "Synthetic landmark 03"
+    },
+    {
+      "point_code": "P04",
+      "latitude": 26.451,
+      "longitude": 80.3463,
+      "landmark": "Synthetic landmark 04"
+    },
+    {
+      "point_code": "P05",
+      "latitude": 26.451,
+      "longitude": 80.3464,
+      "landmark": "Synthetic landmark 05"
+    },
+    {
+      "point_code": "P06",
+      "latitude": 26.451,
+      "longitude": 80.3465,
+      "landmark": "Synthetic landmark 06"
+    },
+    {
+      "point_code": "P07",
+      "latitude": 26.451,
+      "longitude": 80.3466,
+      "landmark": "Synthetic landmark 07"
+    },
+    {
+      "point_code": "P08",
+      "latitude": 26.451,
+      "longitude": 80.3467,
+      "landmark": "Synthetic landmark 08"
+    },
+    {
+      "point_code": "P09",
+      "latitude": 26.451,
+      "longitude": 80.3468,
+      "landmark": "Synthetic landmark 09"
+    },
+    {
+      "point_code": "P10",
+      "latitude": 26.451,
+      "longitude": 80.3469,
+      "landmark": "Synthetic landmark 10"
+    }
+  ]
+}

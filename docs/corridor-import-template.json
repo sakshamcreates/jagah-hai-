@@ -1,0 +1,77 @@
+{
+  "corridor_id": "",
+  "name": "",
+  "road_side": "",
+  "geometry_coordinates": [
+    [
+      null,
+      null
+    ],
+    [
+      null,
+      null
+    ]
+  ],
+  "points": [
+    {
+      "point_code": "P01",
+      "latitude": null,
+      "longitude": null,
+      "landmark": ""
+    },
+    {
+      "point_code": "P02",
+      "latitude": null,
+      "longitude": null,
+      "landmark": ""
+    },
+    {
+      "point_code": "P03",
+      "latitude": null,
+      "longitude": null,
+      "landmark": ""
+    },
+    {
+      "point_code": "P04",
+      "latitude": null,
+      "longitude": null,
+      "landmark": ""
+    },
+    {
+      "point_code": "P05",
+      "latitude": null,
+      "longitude": null,
+      "landmark": ""
+    },
+    {
+      "point_code": "P06",
+      "latitude": null,
+      "longitude": null,
+      "landmark": ""
+    },
+    {
+      "point_code": "P07",
+      "latitude": null,
+      "longitude": null,
+      "landmark": ""
+    },
+    {
+      "point_code": "P08",
+      "latitude": null,
+      "longitude": null,
+      "landmark": ""
+    },
+    {
+      "point_code": "P09",
+      "latitude": null,
+      "longitude": null,
+      "landmark": ""
+    },
+    {
+      "point_code": "P10",
+      "latitude": null,
+      "longitude": null,
+      "landmark": ""
+    }
+  ]
+}
